@@ -24,9 +24,8 @@
 	},
 	"devDependencies": {
 		"@feature-sliced/steiger-plugin": "^0.5.7",
+		"@ianvs/prettier-plugin-sort-imports": "^4.7.1",
 		"@m-social/cspell-config": "^0.3.1",
-		"@m-social/eslint-config-next": "^1.2.0",
-		"@m-social/prettier-config-react": "^2.0.0",
 		"@types/node": "^20",
 		"@types/react": "^19",
 		"@types/react-dom": "^19",
@@ -39,6 +38,5 @@
 		"prettier": "^3.8.1",
 		"steiger": "^0.5.11",
 		"typescript": "^5"
-	},
-	"prettier": "@m-social/prettier-config-react"
+	}
 }
