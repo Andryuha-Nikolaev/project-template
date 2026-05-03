@@ -1,0 +1,12 @@
+:root {
+	--font-size-init-number: 16;
+	--font-size_normal: calc(var(--font-size-init-number) * 1px);
+	--font-size_small: 14px;
+	--font-line-height: normal;
+
+	--color-white: #fff;
+	--color-black: #000;
+
+	--color-background-primary: var(--color-black);
+	--color-text-primary: var(--color-white);
+}

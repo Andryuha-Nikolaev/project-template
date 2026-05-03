@@ -1,0 +1,6 @@
+@use "$styles/functions/convert";
+
+.block {
+	min-height: convert.to-rem(70);
+	margin: convert.to-rem(70) auto;
+}

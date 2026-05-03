@@ -1,0 +1,21 @@
+{
+  "folders": [
+    {
+      "name": "root",
+      "path": "."
+    },
+    {
+      "name": "frontend",
+      "path": "./source-code/frontend"
+    },
+    {
+      "name": "backend",
+      "path": "./source-code/backend"
+    }
+  ],
+  "settings": {
+    "files.exclude": {
+      "source-code": true
+    }
+  }
+}

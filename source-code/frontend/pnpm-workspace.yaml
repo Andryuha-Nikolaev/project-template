@@ -1,0 +1,7 @@
+ignoredBuiltDependencies:
+  - lefthook
+
+onlyBuiltDependencies:
+  - '@parcel/watcher'
+  - sharp
+  - unrs-resolver

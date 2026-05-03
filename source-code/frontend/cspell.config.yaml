@@ -1,0 +1,8 @@
+import:
+  - "@m-social/cspell-config"
+dictionaryDefinitions:
+  - name: "project-words"
+    path: "./.cspell/project-words.txt"
+    addWords: true
+dictionaries:
+  - "project-words"

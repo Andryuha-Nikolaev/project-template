@@ -1,0 +1,43 @@
+@use "$styles/variables/colors";
+@use "$styles/variables/fonts";
+@use "$styles/mixins/typography";
+
+html {
+	font-size: var(--font-size_small);
+	@media (min-width: 320px) {
+		font-size: var(--font-size_normal);
+	}
+}
+
+html,
+body {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+	min-height: 100%;
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+}
+
+body {
+	width: 100%;
+	line-height: var(--font-line-height);
+	font-family: fonts.$font-open-sans;
+	font-weight: 400;
+	background-color: colors.$background-primary;
+	color: colors.$text-primary;
+	-webkit-text-size-adjust: 100%;
+}
+
+p {
+	@include typography.main-text;
+}
+
+a,
+button {
+	color: inherit;
+}
