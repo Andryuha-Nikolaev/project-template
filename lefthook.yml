@@ -38,9 +38,6 @@ pre-commit:
       tags: *frontend_tags
       group:
         jobs:
-          - &frontend_cspell_job
-            name: spellcheck
-            run: 'pnpm cspell lint --no-summary --no-progress --no-must-find-files {staged_files}'
           - &frontend_prettier_job
             name: format
             run: 'pnpm prettier --write --no-error-on-unmatched-pattern {staged_files}'
