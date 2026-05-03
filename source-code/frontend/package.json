@@ -9,7 +9,6 @@
 		"lint:types": "tsc --noEmit",
 		"lint:code": "eslint ./src",
 		"lint:arch": "steiger ./src",
-		"lint:cspell": "cspell lint --no-summary --no-progress --no-must-find-files ./src",
 		"lint": "pnpm lint:types && pnpm lint:code && pnpm lint:arch && pnpm lint:cspell",
 		"prepare": "is-in-ci || lefthook install"
 	},
