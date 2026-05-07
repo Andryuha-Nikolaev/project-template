@@ -1,7 +1,7 @@
 min_version: 1.11.16
 
 only_develop_branch: &only_develop_branch
-  - ref: '#79131-initial-project'
+  - ref: 'develop'
 
 pre-merge-commit:
   only: *only_develop_branch
